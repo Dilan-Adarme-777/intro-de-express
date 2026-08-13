@@ -1,7 +1,0 @@
-app.get("/api/aprendices/Daniel", (req, res) => {
-    const nombreRecibido = re.params.nombre
-    const datosAprendiz = listaAprendices.filter(aprendiz => aprendiz.
-    nombre === nombreRecibido)
-    res.json({"datos aprendiz": datosAprendiz
-    });
-});
